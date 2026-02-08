@@ -92,7 +92,7 @@ Skopiuj wygenerowany prompt systemowy do Custom Instructions w Claude lub użyj 
 ## Kontakt
 
 - 🌐 Website: [superhero.tech](https://superhero.tech)
-- 📧 Email: superhero@superhero.tech
+- 📧 Email: piotr@kaca.la
 - 📚 Kurs: [aiproductheroes.pl](https://aiproductheroes.pl)
 - 📬 Newsletter: [superherotech.substack.com](https://superherotech.substack.com)
 
